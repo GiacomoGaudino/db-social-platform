@@ -1,0 +1,33 @@
+## Table users
+- id INT PK AUTO_INCREMENT UNIQUE
+- username VARCHAR(50) NN
+- email VARCHAR(50) NN UNIQUE
+- password VARCHAR(50) NN 
+- birthday DATETIME NULL
+- phone VARCHAR(15) NULL 
+- profile_photo VARCHAR(255) NULL 
+- created_at DATETIME NULL 
+
+
+## Table posts 
+- id INT PK AUTO_INCREMENT UNIQUE
+- title VARCHAR(100) NN 
+- content VARCHAR(255) NN
+- user_id FK INT NN 
+- tags VARCHAR(50) NULL
+- date DATETIME NN  
+
+## Table medias
+- id INT PK AUTO_INCREMENT UNIQUE
+- type VARCHAR(50) NN
+- url VARCHAR(255) NN 
+- user_id INT FK NN 
+
+## Table post_media
+- post_id
+- media_id
+
+## Table likes
+- post_id FK INT NN
+- user_id FK INT NN
+- date DATETIME NN  
